@@ -1,0 +1,39 @@
+{
+  "name": "portico-check",
+  "version": "1.0.0",
+  "description": "Zero-dependency local Windows .exe/.dll/.com/.zip compatibility inspector (CLI + MCP Server) for Apple Silicon Macs and Wine.",
+  "type": "module",
+  "bin": {
+    "portico-check": "./bin/portico-check.mjs"
+  },
+  "exports": {
+    ".": "./src/pe-analyzer.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/portico-check.test.mjs"
+  },
+  "keywords": [
+    "apple-silicon",
+    "wine",
+    "macos",
+    "gaming",
+    "pe32",
+    "pe64",
+    "directx",
+    "dxvk",
+    "mcp",
+    "mcp-server",
+    "portico",
+    "steam"
+  ],
+  "author": "BixiaLab Studio <support@bixialab.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/riverbii/portico-check.git"
+  },
+  "homepage": "https://portico.bixialab.com/try/",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
