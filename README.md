@@ -1,6 +1,12 @@
 # portico-check
 
+[![portico-check MCP server](https://glama.ai/mcp/servers/riverbii/portico-check/badges/score.svg)](https://glama.ai/mcp/servers/riverbii/portico-check)
+
 Zero-dependency local Windows `.exe` / `.dll` / `.com` / `.zip` compatibility checker for **Apple Silicon Macs & Wine** — available as both a **CLI** and an **MCP Server** (for Claude Desktop, Cursor, Windsurf, and coding agents).
+
+## Glama MCP Server Listing
+
+View tool definitions, inspect quality scores, or test online with [MCP Inspector](https://glama.ai/mcp/inspector) on the [portico-check Glama listing](https://glama.ai/mcp/servers/riverbii/portico-check).
 
 Everything runs 100% locally in memory. Zero bytes ever leave your machine.
 
